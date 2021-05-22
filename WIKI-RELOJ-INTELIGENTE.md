@@ -22,7 +22,7 @@
 
 <strong> b. Código </strong>
 
-```Todo el código lo hemos realizado en lenguaje C y hemos utilizado el programa CodeBlocks para ir comprobando como evolucionaba nuestro programa conforme avanzábamos añadiendo el código. El código del programa está formado por librerías, funciones, bucles, estructuras, ficheros, el uso de la tabla ASCII y ANSI escape codes. A continuación vamos a explicar cada parte detalladamente. ```
+<p> Todo el código lo hemos realizado en lenguaje C y hemos utilizado el programa CodeBlocks para ir comprobando como evolucionaba nuestro programa conforme avanzábamos añadiendo el código. El código del programa está formado por librerías, funciones, bucles, estructuras, ficheros, el uso de la tabla ASCII y ANSI escape codes. A continuación vamos a explicar cada parte detalladamente. </p>
 
 * **Librerías**
 
