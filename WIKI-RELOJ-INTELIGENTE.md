@@ -73,6 +73,8 @@
 
 ![](https://github.com/aigora/twIE_2021-proyecto_asfj/blob/07b34ef814b0c1c343bc7c6eae1b93bc27b3d3a0/gps.jpg?raw=true)
 
+El GPS hace una simulación básica de cómo funciona un GPS real, incluyendo también las funciones de localizar  pacientes de COVID-19 y dirigir al usuario a su casa, su universidad o a un punto cualquiera en el mapa.
+
 **f. Calculadora**
 
 ![](https://github.com/aigora/twIE_2021-proyecto_asfj/blob/776a825799ba66c2537f35585dd540ee1ee521f3/calculadora.png?raw=true)
