@@ -1,4 +1,5 @@
-#   RELOJ INTELIGENTE
+#   RELOJ INTELIGENTE  
+![](https://github.com/aigora/twIE_2021-proyecto_asfj/blob/07b34ef814b0c1c343bc7c6eae1b93bc27b3d3a0/proyecto.jpg?raw=true) 
 
 ##  1. Presentación del proyecto
 
@@ -62,11 +63,19 @@
 
 **c. Temporizadores**
 
-**d. Calendario**
+![](https://github.com/aigora/twIE_2021-proyecto_asfj/blob/07b34ef814b0c1c343bc7c6eae1b93bc27b3d3a0/temporizador.png?raw=true)
+
+**d. Calendario** 
+
+![](https://github.com/aigora/twIE_2021-proyecto_asfj/blob/07b34ef814b0c1c343bc7c6eae1b93bc27b3d3a0/calendario.png?raw=true)
 
 **e. GPS**
 
+![](https://github.com/aigora/twIE_2021-proyecto_asfj/blob/07b34ef814b0c1c343bc7c6eae1b93bc27b3d3a0/gps.jpg?raw=true)
+
 **f. Calculadora**
+
+![](https://github.com/aigora/twIE_2021-proyecto_asfj/blob/776a825799ba66c2537f35585dd540ee1ee521f3/calculadora.png?raw=true)
 
 <p> Esta calculadora hace las operaciones básicas que podemos necesitar hacer en nuestro día a día. Es posible hacer sumas, restas, multiplicaciones y divisiones. </p>
 
