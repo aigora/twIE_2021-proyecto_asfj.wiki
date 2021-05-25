@@ -34,10 +34,10 @@
 
 * **Constantes**
 
-    *N: constante para la dimensión del mapa del gps.
-    *colores/estilos: constante para modificar facilmente los colores y estilos de letra.
-    *RESET: constante para resetear las modificaciones de color o estilo de texto.
-    *LIMP: constante para "limpiar la pantalla" y empezar a escribir arriba. 
+    * N: constante para la dimensión del mapa del gps.
+    * colores/estilos: constante para modificar facilmente los colores y estilos de letra.
+    * RESET: constante para resetear las modificaciones de color o estilo de texto.
+    * LIMP: constante para "limpiar la pantalla" y empezar a escribir arriba. 
 
 * **Funciones**
 
