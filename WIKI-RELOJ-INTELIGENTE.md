@@ -36,7 +36,7 @@
 * **Funciones**
 
     * Explicación de las principales funciones
-        * Función 1
+        * Random(): es una función que simplemente ahorra unas líneas sacando un número entero aleatorio menor que 50 mediante el uso de rand, dividiendo el número aleatorio, para sacar su resto.
         * Función 2
     * Prototipo de las funciones
         * Prototipo función 1
