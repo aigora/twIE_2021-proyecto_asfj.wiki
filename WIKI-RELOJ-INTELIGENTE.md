@@ -31,12 +31,13 @@
     * _<time.h>:_ está relacionado con formato de hora y fecha es un archivo de cabecera de la biblioteca estándar del lenguaje de programación C que contiene funciones para manipular y formatear la fecha y hora del sistema. 
     * _<stdlib.h>:_ significa "standard library", es el archivo de cabecera de la biblioteca estándar de propósito general.
     * _<conio.h>:_ Esta cabecera declara varias funciones útiles para mejorar el rendimiento de la «entrada y salida por consola» desde un programa.
+
 * **Constantes**
 
-        *N: constante para la dimensión del mapa del gps.
-        *colores/estilos: constante para modificar facilmente los colores y estilos de letra.
-        *RESET: constante para resetear las modificaciones de color o estilo de texto.
-        *LIMP: constante para "limpiar la pantalla" y empezar a escribir arriba. 
+    *N: constante para la dimensión del mapa del gps.
+    *colores/estilos: constante para modificar facilmente los colores y estilos de letra.
+    *RESET: constante para resetear las modificaciones de color o estilo de texto.
+    *LIMP: constante para "limpiar la pantalla" y empezar a escribir arriba. 
 
 * **Funciones**
 
