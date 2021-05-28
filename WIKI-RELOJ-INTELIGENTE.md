@@ -146,6 +146,14 @@ El logo para esta aplicación es el siguiente:
 
 ## 4. Tutorial
 
+El propio reloj es muy intuitivo y va dando instrucciones sobre como usar sus funciones. 
+Comienza mostrando la hora y fecha actual, junto con el menú principal. En este menú el reloj saluda al usuario y le da las opciones principales del reloj: Temporizadores, Calendario, GPS, Calculadora o Cerrar sesión. Dentro de cada una de estas funciones aparecerá otro menú donde se muestran las subfunciones y la vuelta atrás al menú principal. 
+
+Este reloj está adaptado al uso mediante teclado, por lo que la manera para moverse por las funciones y subfunciones o bien volver atrás y cerrar sesión es mediante teclas numéricas y algunas letras. En el uso de letras para el manejo del reloj deben respetarse las minúsculas dadas en las instrucciones. En cuanto a los recordatorios se pueden usar tanto mayúsculas como minúsculas. Un detalle de esta subfunción es que existen 3 tipos de recordatorios que puede sacar por pantalla si el usuario lo desea: cumples, examenes y festivos. Para que el programa lo reconozca fácilmente, el usuario debe escribir esas palabras en tipo_de_recordatorio a la hora de crear uno si es que es de ese tipo (si no, debe escribir su propio tipo).
+
+Por último sólo decir que esperamos que disfrute de nuestro reloj!
+
+
 ## 5. ¿Por qué lo hemos organizado así?
 
 <p> Lo hemos organizado de esta forma ya que hemos pensado que es la más adecuada para diseñar el software de un reloj inteligente basándonos en nuestros propios relojes. Hemos definido las funciones que nos parecían muy útiles para facilitar el día a día </p>
