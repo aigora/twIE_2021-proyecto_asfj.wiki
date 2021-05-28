@@ -105,7 +105,10 @@
 
 **c. Funciones de nuestro reloj**
 
-* **_Temporizadores._** 
+* **_Temporizadores._** Esta aplicación tiene las opciones de:
+    * Cronómetro: puede comenzar, pausar y continuar usando el cronómetro siguiendo las instrucciones que el propio reloj da. Además de poder volver al menú de temporizadores cuando desee.
+    * Cuenta atrás: da la opción al usuario de escribir los segundos, minutos y horas que desea para realizar cuenta atrás.
+    * Ciclos de tiempo: el reloj incluye programado el método pomodoro (muy usado para estudiar y realizar descansos). El usuario puede escoger cuantos ciclos de estudio hacer.
 
 El logo para esta aplicación es el siguiente:
 
