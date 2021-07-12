@@ -20,7 +20,7 @@
 
 **a. Esquema**
 
-![](https://github.com/aigora/twIE_2021-proyecto_asfj/blob/07850c90ca003951e1e5bac9a09954fec445576b/diagrama_flujo%20(2).png?raw=true)
+![](https://github.com/aigora/twIE_2021-proyecto_asfj/blob/master/Diagrama_Flujo.png?raw=true)
 
 **b. Código**
 
