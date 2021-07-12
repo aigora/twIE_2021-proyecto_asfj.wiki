@@ -4,7 +4,7 @@
 
 ##  1. Presentación del proyecto
 
-<p>Este es un proyecto realizado por 4 estudiantes, que consiste en realizar el software de un reloj inteligente. Este reloj inteligente es capaz de hacer varias funciones que hemos considerado que pueden ser útiles en nuestro día a día, como la implementación de un calendario en el cual se pueden definir eventos. Otras funciones que hemos considerado importantes son las del cronometro, temporizador, calculadora y GPS. </p>
+<p>Este es un proyecto realizado por 3 estudiantes, que consiste en realizar el software de un reloj inteligente. Este reloj inteligente es capaz de hacer varias funciones que hemos considerado que pueden ser útiles en nuestro día a día, como la implementación de un calendario en el cual se pueden definir eventos. Otras funciones que hemos considerado importantes son las del cronometro, temporizador, calculadora y GPS. </p>
 
 ##  2. Objetivos
 
@@ -14,7 +14,7 @@
 
 * **Objetivos obtenidos**
 
-<p> Finalmente hemos conseguido que todos nuestros objetivos se cumplan. Nuestro reloj da la hora y la fecha al inicio del programa y luego puede hacer las distintas funciones que propusimos. Dentro del calendario podemos ver, añadir, editar o eliminar recordatorios. En los ciclos de tiempo podemos seleccionar el método pomodoro y el ciclo de menstruación. Y en GPS tenemos las opciones de localización, radar covid y dirección. </p>
+<p> Finalmente hemos conseguido que todos nuestros objetivos se cumplan e incluso hemos conseguido nuevas funciones que no estaban en nuestros objetivos principales. Nuestro reloj da la hora y la fecha al inicio del programa y luego puede hacer las distintas funciones que propusimos. Dentro del calendario podemos ver, añadir, editar o eliminar recordatorios. En los ciclos de tiempo podemos seleccionar el método pomodoro, el método tábata y crear nuestro propio ciclo de tiempo. Y en GPS tenemos las opciones de localización, radar covid y dirección. Hemos añadido la función de suerte, que tiene la opción de lanzar una moneda, lanzar un dado, elegir una carta de la baraja española y elegir entre 'n' opciones dadas por el usuario </p>
 
 ## 3. Funcionalidades implementadas
 
@@ -108,7 +108,7 @@
 * **_Temporizadores._** Esta aplicación tiene las opciones de:
     * Cronómetro: puede comenzar, pausar y continuar usando el cronómetro siguiendo las instrucciones que el propio reloj da. Además de poder volver al menú de temporizadores cuando desee.
     * Cuenta atrás: da la opción al usuario de escribir los segundos, minutos y horas que desea para realizar cuenta atrás.
-    * Ciclos de tiempo: el reloj incluye programado el método pomodoro (muy usado para estudiar y realizar descansos). El usuario puede escoger cuantos ciclos de estudio hacer.
+    * Ciclos de tiempo: el reloj incluye el método pomodoro (muy usado para estudiar y realizar descansos). El usuario puede escoger cuantos ciclos de estudio hacer. También esta el método tábata que es un ciclo de tiempo que se usa para hacer ejercicio, consiste en hacer ejercicio durante 25 segundos las máximas repeticiones posibles y descansar 5 (se realiza 8 veces, se dice que se realiza un tábata). También está la opción de que el usuario eleja el tiempo de trabajo, el tiempo de descanso y las veces que desea que se repita dicho ciclo.
 
 El logo para esta aplicación es el siguiente:
 
@@ -136,18 +136,22 @@ El logo para esta aplicación es el siguiente:
 ![](https://github.com/aigora/twIE_2021-proyecto_asfj/blob/07b34ef814b0c1c343bc7c6eae1b93bc27b3d3a0/gps.jpg?raw=true)
 
 
-* **_Calculadora._** Esta calculadora hace las operaciones básicas que podemos necesitar hacer en nuestro día a día. Es posible hacer sumas, restas, multiplicaciones y divisiones. 
+* **_Calculadora._** Esta calculadora hace las operaciones básicas que podemos necesitar hacer en nuestro día a día. Es posible hacer sumas, restas, multiplicaciones y divisiones. También puede realizar otras funciones como calcular medias (aritmética y ponderada), resolver ecuaciones de segundo grado y sistemas de ecuaciones (de dos y tres incógnitas)
 
 El logo para esta aplicación es el siguiente:
 
 ![](https://github.com/aigora/twIE_2021-proyecto_asfj/blob/776a825799ba66c2537f35585dd540ee1ee521f3/calculadora.png?raw=true)
+
+* **_Suerte._** Se trata de una función la cual da resultados completamente aleatorios. Tiene la posibilidad de lanzar una moneda (muestra en pantalla si salió cara o cruz), lanzar un dado (muestra en pantalla el número que quedó boca arriba), elegir una carta de la baraja española (muestra en pantalla la carta escogida) y elegir un número entre los que desee el usuario.
+
+El logo de esta aplicación es el siguiente:
 
 
 
 ## 4. Tutorial
 
 El propio reloj es muy intuitivo y va dando instrucciones sobre como usar sus funciones. 
-Comienza mostrando la hora y fecha actual, junto con el menú principal. En este menú el reloj saluda al usuario y le da las opciones principales del reloj: Temporizadores, Calendario, GPS, Calculadora o Cerrar sesión. Dentro de cada una de estas funciones aparecerá otro menú donde se muestran las subfunciones y la vuelta atrás al menú principal. 
+Comienza mostrando la hora y fecha actual, junto con el menú principal. En este menú el reloj saluda al usuario y le da las opciones principales del reloj: Temporizadores, Calendario, GPS, Calculadora, Suerte o Cerrar sesión. Dentro de cada una de estas funciones aparecerá otro menú donde se muestran las subfunciones y la vuelta atrás al menú principal. 
 
 Este reloj está adaptado al uso mediante teclado, por lo que la manera para moverse por las funciones y subfunciones o bien volver atrás y cerrar sesión es mediante teclas numéricas y algunas letras. En el uso de letras para el manejo del reloj deben respetarse las minúsculas dadas en las instrucciones. En cuanto a los recordatorios se pueden usar tanto mayúsculas como minúsculas. Un detalle de esta subfunción es que existen 3 tipos de recordatorios que puede sacar por pantalla si el usuario lo desea: cumples, examenes y festivos. Para que el programa lo reconozca fácilmente, el usuario debe escribir esas palabras en tipo_de_recordatorio a la hora de crear uno si es que es de ese tipo (si no, debe escribir su propio tipo).
 
