@@ -70,6 +70,8 @@
 
         * char coincide (char a[]): esta función comprueba si el vector donde se almacena el tipo de recordatorio coincide con "cumple", "examen" o "festivo", para catalogarlo. Devuelve según cada caso una letra diferente.
 
+        * void direccióm(int co1,int co2,int x,int y):Esta función pasa por pantalla la dirección y distancia desde el punto x,y hasta el punto co1,co2.
+
 * **Estructuras**
 
     * Estructura fecha: almacena 3 datos numéricos en cada fecha: día, mes y año.
@@ -133,11 +135,11 @@ El logo para esta aplicación es el siguiente:
 
 * **_GPS._** El nuevo GPS representa un área de 50x50 unidades alrededor del usuario, el cuál tiene la opción de situarse en un área de 2000x2000, la función comienza pidiendo al usuario sus coordenadas, las de su casa y las de su escuela, las cuales se guardan en un fichero, para que el usuario pueda acceder a ellas la próxima vez que use el GPS; después el reloj tiene las siguientes opciones:
 
-    *Radar covid: representa al usuario en un área de 50x50 y posiciona aleatoriamente un número aleatorio menor que 5 de pacientes de covid 19 en él.
+    * Radar covid: representa al usuario en un área de 50x50 y posiciona aleatoriamente un número aleatorio menor que 5 de pacientes de covid 19 en él.
 
-    *Dirección: le da la dirección y distancia desde cualquier punto a las coordenadas del usuario, teniendo las opciones predeterminadas de casa y universidad.
+    * Dirección: le da la dirección y distancia desde cualquier punto a las coordenadas del usuario, teniendo las opciones predeterminadas de casa y universidad.
 
-    *Localización: representa el área de 50x50 unidades alrededor del usuario, representando también casa y universidad, también le da al usuario la opción de moverse por el mapa con entradas por teclado.
+    * Localización: representa el área de 50x50 unidades alrededor del usuario, representando también casa y universidad, también le da al usuario la opción de moverse por el mapa con entradas por teclado.
 
 El logo para esta aplicación es el siguiente:
 
