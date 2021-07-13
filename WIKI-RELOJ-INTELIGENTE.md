@@ -70,7 +70,7 @@
 
         * char coincide (char a[]): esta función comprueba si el vector donde se almacena el tipo de recordatorio coincide con "cumple", "examen" o "festivo", para catalogarlo. Devuelve según cada caso una letra diferente.
 
-        * void direccióm(int co1,int co2,int x,int y):Esta función pasa por pantalla la dirección y distancia desde el punto x,y hasta el punto co1,co2.
+        * void dirección(int co1,int co2,int x,int y):Esta función pasa por pantalla la dirección y distancia desde el punto x,y hasta el punto co1,co2.
 
 * **Estructuras**
 
