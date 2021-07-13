@@ -182,10 +182,10 @@ Este reloj está adaptado al uso mediante teclado, por lo que la manera para mov
      <p>4. Eliminar recordatorios existentes y empezar a crear de nuevo</p>
      <p>5. Atrás</p>
 
-**3. GPS** @sergio
-     <p>1. Radar covid</p>
-     <p>2. Dirección</p>
-     <p>3. Localización</p>
+**3. GPS:** la primera vez que abres esta función te pide tus coordenadas, las de tu universidad y las de tu casa, el resto de veces te da la opción de usar las últimas que usaste o introducir unas nuevas.
+     <p>1. Radar covid: pasa por pantalla un mapa con la posición de los pacientes covid en tu zona respecto de tus coordenadas, y te pone el número de pacientes,</p>
+     <p>2. Dirección: te da tres opciones : 1 para sacar por pantalla la dirección y distancia a tu casa, 2 para sacar por pantalla la dirección y distancia a tu universidad y 3 para sacar por pantalla la dirección y distancia a el punto que elijas, pidiéndote sus posiciones x e y, 4 para salir.</p>
+     <p>3. Localización: representa el área de 50x50 alrededor del usuario, y te da las opciones de moverte dentro del mismo usando W para moverse hacia arriba,A para moverse hacia la izquierda,S para moverse hacia abajo y D para moverse hacia la derecha, por último puedes usar la E para salir de esta opción.</p>
      <p>4. Atrás</p>
 
 **4. Calculadora:** al seleccionar esta función se abre un submenú con la distintas opciones a elegir.
