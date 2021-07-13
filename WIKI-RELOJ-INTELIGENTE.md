@@ -38,13 +38,15 @@
 
 * **Constantes**
 
-    * N: constante para la dimensión del mapa del gps.
+    * INICIO: constante para empezar a escribir al principio de la pantalla sin eliminar lo que ya hay (usado para las animaciones).
 
     * colores/estilos: constante para modificar facilmente los colores y estilos de letra.
 
     * RESET: constante para resetear las modificaciones de color o estilo de texto.
 
     * LIMP: constante para "limpiar la pantalla" y empezar a escribir arriba. 
+
+    * FIN/ERRORES: constantes para detectar si el usuario escribe "FIN" (y el programa de cierra) o si ha cometido varios errores seguidos sacarle a la opción anterior.
 
 * **Funciones**
 
@@ -62,15 +64,23 @@
 
         * int imprimir_fichero(int numeracion): está función saca por pantalla todos los recordatorios del fichero. La variable de numeracion decide si aparecen numerados o no los recordatorios (para ver todos los recordatorios aparecen sin numerar, pero para escoger cual se desea editar, sí). Devuelve el número de líneas. 
 
-        * void imprimir_tipo_rec (char c, int nu): según se elija, sacará por pantalla los recordatorios tipo cumpleaños, tipo examen o tipo festivo. El tipo viene dado por "c" y "nu" será el número de líneas del fichero.
+        * void imprimir_tipo_rec (int c, int nu): según se elija, sacará por pantalla los recordatorios tipo cumpleaños, tipo examen o tipo festivo. El tipo viene dado por "c" y "nu" será el número de líneas del fichero.
 
         * void copio_fichero(): esta función copia el fichero de recordatorios en un fichero temporal.
 
-        * void editar_fichero(int nu, int ed, char edit): vuelve a copiar los recordatorios en el fichero original, copiándolos del fichero temporal y modificando lo que el usuario haya decidido. "nu" es el número de líneas/recordatorios totales, "ed" es el número de línea del recordatorio que se va a editar y "edit" es la variable que decide si se editará la fecha o el nombre del recordatorio.
+        * void editar_fichero(int nu, int ed, int edit): vuelve a copiar los recordatorios en el fichero original, copiándolos del fichero temporal y modificando lo que el usuario haya decidido. "nu" es el número de líneas/recordatorios totales, "ed" es el número de línea del recordatorio que se va a editar y "edit" es la variable que decide si se editará la fecha o el nombre del recordatorio.
 
         * char coincide (char a[]): esta función comprueba si el vector donde se almacena el tipo de recordatorio coincide con "cumple", "examen" o "festivo", para catalogarlo. Devuelve según cada caso una letra diferente.
 
         * void dirección(int co1,int co2,int x,int y):Esta función pasa por pantalla la dirección y distancia desde el punto x,y hasta el punto co1,co2.
+
+        * int cuenta_caracteres (char mmm[]): Cuenta el número de caracteres que el usuario ha escrito por teclado para luego compararlo con la longitud de la cadena.
+
+        * int salir(char fin[N]): Comprueba si el usuario escribió "FIN".
+
+        * float numero (int minimo, int maximo)/float numero_entero (int minimo, int maximo): Función que pide un número al usuario y comprueba que esté bien escrito, si escribió "FIN" o si escribió mal los datos varias veces seguidas.
+
+        * void animacion...(): saca por pantalla la animación indicada.
 
 * **Estructuras**
 
@@ -84,6 +94,8 @@
           * Recordatorios_calendario.txt, donde se almacenan los recordatorios (fecha y nombre del recordatorio)
           * Recordatorios_copia.txt, que es un fichero que se usa temporalmente en la función de editar recordatorios.
           * Tipos_de_IVA, es un fichero solo de lectura en el cual están explicados los tipos de IVA que existen y hay una lista de elementos, los cuales pertenecen a un tipo distinto de IVA para que el usuario se capaz de determinar a que tipo corresponde su producto.
+          *coordenadas.txt, para registrar las últimas coordenadas.
+          *animaciones... una para cada animación.
 
     * El formato utilizado para los recordatorios es CSV, separando los diferentes datos de cada línea con ";" en este caso. De tal manera que los datos quedan en cada línea de la siguiente manera: dia;mes;año;tipo_de_recordatorio;recordatorio\n  Escribiendo siempre la fecha en forma numérica y sin espacios en el tipo de recordatorio o en el recordatorio.
 
@@ -111,7 +123,6 @@
 **c. Funciones de nuestro reloj**
 
 * **_Temporizadores._** Esta aplicación tiene las opciones de:
-    * Cronómetro: puede comenzar, pausar y continuar usando el cronómetro siguiendo las instrucciones que el propio reloj da. Además de poder volver al menú de temporizadores cuando desee.
     * Cuenta atrás: da la opción al usuario de escribir los segundos, minutos y horas que desea para realizar cuenta atrás.
     * Ciclos de tiempo: el reloj incluye el método pomodoro (muy usado para estudiar y realizar descansos). El usuario puede escoger cuantos ciclos de estudio hacer. También esta el método tábata que es un ciclo de tiempo que se usa para hacer ejercicio, consiste en hacer ejercicio durante 25 segundos las máximas repeticiones posibles y descansar 5 (se realiza 8 veces, se dice que se realiza un tábata). También está la opción de que el usuario elija el tiempo de trabajo, el tiempo de descanso y las veces que desea que se repita dicho ciclo.
 
@@ -123,7 +134,7 @@ El logo para esta aplicación es el siguiente:
 
     * Ver recordatorios, donde se muestra el numero de recordatorios registrados, los actuales(si hay) y da las opciones de ver los exámenes, cumpleaños o festivos registrados, además de poder mostrar todos los eventos.
 
-    * Añadir recordatorio, donde se pueden añadir a la vez tantos como el usuario desee.
+    * Añadir recordatorio, donde el usuario puede escoger entre los tipos de recordatorios preestablecidos, escribir su propio tipo o bien escribir un recordatorio sin tipo.
 
     * Editar recordatorio, donde el usuario escoge que evento editar además de si lo que quiere cambiar es la fecha o el nombre del recordatorio.
 
@@ -163,6 +174,7 @@ El logo de esta aplicación es el siguiente:
 
 El propio reloj es muy intuitivo y va dando algunas instrucciones sobre como usar sus funciones. 
 
+A lo largo del programa se podrá escribir "FIN" para finalizar si así lo desea (con la excepción del momento de escribir el tipo de recordatorio o el recordatorio en sí).
 Comienza mostrando la hora y fecha actual, junto con el menú principal.
 En el menú, el reloj saluda al usuario y le da las opciones principales que el reloj puede realizar. Dentro de cada una de estas funciones aparecerá otro menú donde se muestran las subfunciones y la vuelta atrás al menú principal.
 Este reloj está adaptado al uso mediante teclado, por lo que la manera para moverse por las funciones y subfunciones o bien volver atrás y cerrar sesión es mediante teclas numéricas. También está la posibilidad de escribir 'FIN' en cualquier parte del programa (a excepción de cuando se está escribiendo dentro de un fichero, como puede ser al escribir un recordatorio), al escribirlo el programa termina y cierra sesión.
@@ -170,17 +182,16 @@ Este reloj está adaptado al uso mediante teclado, por lo que la manera para mov
 <p> Ahora va la explicación de como trabaja cada función de nuestro reloj inteligente: </p>
 
 **1. Temporizadores:** al seleccionar esta función se abre un submenú con la distintas opciones a elegir.
-     <p>1. Cronómetro: para iniciar el contador es necesario pulsar la tecla de 'espacio' y el contador empezará a sumar segundos, si se vuelve a pulsar dicha tecla se pausará. Para salir de esta función, hay que pulsar dos veces la tecla 't'.</p>
      <p>2. Cuenta atrás: lo primero que pide es determinar el tiempo que deseamos poner en nuestra cuenta atrás. Una vez introducidos los segundos, los minutos y las horas, nos pondrá un recuento de los valores introducidos y empezará la cuenta atrás, en cuanto termine volverá al menú de temporizadores.</p>
      <p>3. Ciclos de tiempo: cuando queremos determinar un ciclo de tiempo se abre otro menú que nos da la opción de seleccionar el método pomodoro, el método de tábata y determinar uno (la forma de determinar el tiempo de hacer 'algo' y el de descanso es muy similar al de determinar el tiempo del cronómetro). Una vez que empieza un ciclo, no se vuelve al menú de temporizadores hasta que no termina el ciclo seleccionado.</p>
      <p>4. Atrás: vuelve a menú principal</p>
 
 **2. Calendario** @azu
-     <p>1. Ver recordatorios</p>
-     <p>2. Añadir recordatorios</p>
-     <p>3. Editar recordatorio existente</p>
-     <p>4. Eliminar recordatorios existentes y empezar a crear de nuevo</p>
-     <p>5. Atrás</p>
+     <p>1. Ver recordatorios: al entrar, se muestra el número de recordatorios registrados además de mostrar si hay o no recordatorios para el día de hoy (si los hubiera, saldrían por pantalla). A continuación el usuario puede escoger entre ver un tipo de recordatorio en concreto, todos o bien volver atrás.</p>
+     <p>2. Añadir recordatorios: el programa irá pidiendo al usuario ingresar los datos necesarios para un nuevo recordatorio (día, mes, año, tipo de recordatorio y recordatorio).</p>
+     <p>3. Editar recordatorio existente: Aparecerán todos los registrados de forma numerada, el usuario escogerá cual editar y podrá cambiar la fecha o el tipo y nombre del recordatorio.</p>
+     <p>4. Eliminar recordatorios existentes y empezar a crear de nuevo: borra los registrados y puede empezar a crear recordatorios o bien escribir 0 si no se quieren crear en ese momento.</p>
+     <p>5. Atrás: vuelve a menú principal</p>
 
 **3. GPS:** la primera vez que abres esta función te pide tus coordenadas, las de tu universidad y las de tu casa, el resto de veces te da la opción de usar las últimas que usaste o introducir unas nuevas.
      <p>1. Radar covid: pasa por pantalla un mapa con la posición de los pacientes covid en tu zona respecto de tus coordenadas, y te pone el número de pacientes,</p>
