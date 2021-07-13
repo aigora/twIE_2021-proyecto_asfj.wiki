@@ -128,7 +128,14 @@ El logo para esta aplicación es el siguiente:
 
 ![](https://github.com/aigora/twIE_2021-proyecto_asfj/blob/07b34ef814b0c1c343bc7c6eae1b93bc27b3d3a0/calendario.png?raw=true)
 
-* **_GPS._** Este GPS hace una simulación básica de cómo funciona un GPS real, incluyendo también las funciones de localizar  pacientes de COVID-19 y dirigir al usuario a su casa, su universidad o a un punto cualquiera en el mapa.
+* **_GPS._** El nuevo GPS representa un área de 50x50 unidades alrededor del usuario, el cuál tiene la opción de situarse en un área de 2000x2000, la función comienza pidiendo al usuario sus coordenadas, las de su casa y las de su escuela, las cuales se guardan en un fichero, para que el usuario pueda acceder a ellas la próxima vez que use el GPS; después el reloj tiene las siguientes opciones:
+
+    *Radar covid: representa al usuario en un área de 50x50 y posiciona aleatoriamente un número aleatorio menor que 5 de pacientes de covid 19 en él.
+
+    *Dirección: le da la dirección y distancia desde cualquier punto a las coordenadas del usuario, teniendo las opciones predeterminadas de casa y
+universidad.
+
+    *Localización: representa el área de 50x50 unidades alrededor del usuario, representando también casa y universidad, también le da al usuario la opción de moverse por el mapa con entradas por teclado.
 
 El logo para esta aplicación es el siguiente:
 
