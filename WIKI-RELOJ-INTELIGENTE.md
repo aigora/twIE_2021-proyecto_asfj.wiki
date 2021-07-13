@@ -4,7 +4,7 @@
 
 ##  1. Presentación del proyecto
 
-<p>Este es un proyecto realizado por 3 estudiantes, que consiste en realizar el software de un reloj inteligente. Este reloj inteligente es capaz de hacer varias funciones que hemos considerado que pueden ser útiles en nuestro día a día, como la implementación de un calendario en el cual se pueden definir eventos. Otras funciones que hemos considerado importantes son las del cronometro, temporizador, calculadora y GPS. </p>
+<p>Este es un proyecto realizado por 3 estudiantes, que consiste en realizar el software de un reloj inteligente. Este reloj inteligente es capaz de hacer varias funciones que hemos considerado que pueden ser útiles en nuestro día a día, como la implementación de un calendario en el cual se pueden definir eventos. Otras funciones que hemos considerado importantes son las del cronometro, temporizador, calculadora, suerte y GPS. </p>
 
 ##  2. Objetivos
 
@@ -34,7 +34,7 @@
 
     * _<stdlib.h>:_ significa "standard library", es el archivo de cabecera de la biblioteca estándar de propósito general.
 
-    * _<conio.h>:_ Esta cabecera declara varias funciones útiles para mejorar el rendimiento de la «entrada y salida por consola» desde un programa.
+    * _<math.h>:_ está diseñado para operaciones matemáticas básicas.
 
 * **Constantes**
 
@@ -78,9 +78,12 @@
 
 * **Ficheros**
 
-    * Existen dos ficheros: Recordatorios_calendario.txt, donde se almacenan los recordatorios (fecha y nombre del recordatorio) y Recordatorios_copia.txt. La copia es un fichero que se usa temporalmente en la función de editar recordatorios.
+    * Existen varios ficheros: 
+          * Recordatorios_calendario.txt, donde se almacenan los recordatorios (fecha y nombre del recordatorio)
+          * Recordatorios_copia.txt, que es un fichero que se usa temporalmente en la función de editar recordatorios.
+          * Tipos_de_IVA, es un fichero solo de lectura en el cual están explicados los tipos de IVA que existen y hay una lista de elementos, los cuales pertenecen a un tipo distinto de IVA para que el usuario se capaz de determinar a que tipo corresponde su producto.
 
-    * El formato utilizado es CSV, separando los diferentes datos de cada línea con ";" en este caso. De tal manera que los datos quedan en cada línea de la siguiente manera: dia;mes;año;tipo_de_recordatorio;recordatorio\n  Escribiendo siempre la fecha en forma numérica y sin espacios en el tipo de recordatorio o en el recordatorio.
+    * El formato utilizado para los recordatorios es CSV, separando los diferentes datos de cada línea con ";" en este caso. De tal manera que los datos quedan en cada línea de la siguiente manera: dia;mes;año;tipo_de_recordatorio;recordatorio\n  Escribiendo siempre la fecha en forma numérica y sin espacios en el tipo de recordatorio o en el recordatorio.
 
     * Los ficheros son muy útiles para guardar todos los recordatorios que se quieran y poder acceder a ellos fácilmente, además de poder crear, eliminar o editar.
 
@@ -108,7 +111,7 @@
 * **_Temporizadores._** Esta aplicación tiene las opciones de:
     * Cronómetro: puede comenzar, pausar y continuar usando el cronómetro siguiendo las instrucciones que el propio reloj da. Además de poder volver al menú de temporizadores cuando desee.
     * Cuenta atrás: da la opción al usuario de escribir los segundos, minutos y horas que desea para realizar cuenta atrás.
-    * Ciclos de tiempo: el reloj incluye el método pomodoro (muy usado para estudiar y realizar descansos). El usuario puede escoger cuantos ciclos de estudio hacer. También esta el método tábata que es un ciclo de tiempo que se usa para hacer ejercicio, consiste en hacer ejercicio durante 25 segundos las máximas repeticiones posibles y descansar 5 (se realiza 8 veces, se dice que se realiza un tábata). También está la opción de que el usuario eleja el tiempo de trabajo, el tiempo de descanso y las veces que desea que se repita dicho ciclo.
+    * Ciclos de tiempo: el reloj incluye el método pomodoro (muy usado para estudiar y realizar descansos). El usuario puede escoger cuantos ciclos de estudio hacer. También esta el método tábata que es un ciclo de tiempo que se usa para hacer ejercicio, consiste en hacer ejercicio durante 25 segundos las máximas repeticiones posibles y descansar 5 (se realiza 8 veces, se dice que se realiza un tábata). También está la opción de que el usuario elija el tiempo de trabajo, el tiempo de descanso y las veces que desea que se repita dicho ciclo.
 
 El logo para esta aplicación es el siguiente:
 
@@ -128,14 +131,7 @@ El logo para esta aplicación es el siguiente:
 
 ![](https://github.com/aigora/twIE_2021-proyecto_asfj/blob/07b34ef814b0c1c343bc7c6eae1b93bc27b3d3a0/calendario.png?raw=true)
 
-* **_GPS._** El nuevo GPS representa un área de 50x50 unidades alrededor del usuario, el cuál tiene la opción de situarse en un área de 2000x2000, la función comienza pidiendo al usuario sus coordenadas, las de su casa y las de su escuela, las cuales se guardan en un fichero, para que el usuario pueda acceder a ellas la próxima vez que use el GPS; después el reloj tiene las siguientes opciones:
-
-    *Radar covid: representa al usuario en un área de 50x50 y posiciona aleatoriamente un número aleatorio menor que 5 de pacientes de covid 19 en él.
-
-    *Dirección: le da la dirección y distancia desde cualquier punto a las coordenadas del usuario, teniendo las opciones predeterminadas de casa y
-universidad.
-
-    *Localización: representa el área de 50x50 unidades alrededor del usuario, representando también casa y universidad, también le da al usuario la opción de moverse por el mapa con entradas por teclado.
+* **_GPS._** Este GPS hace una simulación básica de cómo funciona un GPS real, incluyendo también las funciones de localizar  pacientes de COVID-19 y dirigir al usuario a su casa, su universidad o a un punto cualquiera en el mapa.
 
 El logo para esta aplicación es el siguiente:
 
@@ -143,7 +139,7 @@ El logo para esta aplicación es el siguiente:
 ![](https://github.com/aigora/twIE_2021-proyecto_asfj/blob/07b34ef814b0c1c343bc7c6eae1b93bc27b3d3a0/gps.jpg?raw=true)
 
 
-* **_Calculadora._** Esta calculadora hace las operaciones básicas que podemos necesitar hacer en nuestro día a día. Es posible hacer sumas, restas, multiplicaciones y divisiones. También puede realizar otras funciones como calcular medias (aritmética y ponderada), resolver ecuaciones de segundo grado y sistemas de ecuaciones (de dos y tres incógnitas)
+* **_Calculadora._** Esta calculadora hace las operaciones básicas que podemos necesitar hacer en nuestro día a día. Es posible hacer sumas, restas, multiplicaciones y divisiones. También puede realizar otras funciones como calcular medias (aritmética y ponderada), resolver ecuaciones de segundo grado y sistemas de ecuaciones (de dos y tres incógnitas).
 
 El logo para esta aplicación es el siguiente:
 
@@ -153,16 +149,61 @@ El logo para esta aplicación es el siguiente:
 
 El logo de esta aplicación es el siguiente:
 
-
+![](https://github.com/aigora/twIE_2021-proyecto_asfj/blob/master/Suerte.jpg?raw=true)
 
 ## 4. Tutorial
 
-El propio reloj es muy intuitivo y va dando instrucciones sobre como usar sus funciones. 
-Comienza mostrando la hora y fecha actual, junto con el menú principal. En este menú el reloj saluda al usuario y le da las opciones principales del reloj: Temporizadores, Calendario, GPS, Calculadora, Suerte o Cerrar sesión. Dentro de cada una de estas funciones aparecerá otro menú donde se muestran las subfunciones y la vuelta atrás al menú principal. 
+El propio reloj es muy intuitivo y va dando algunas instrucciones sobre como usar sus funciones. 
 
-Este reloj está adaptado al uso mediante teclado, por lo que la manera para moverse por las funciones y subfunciones o bien volver atrás y cerrar sesión es mediante teclas numéricas y algunas letras. En el uso de letras para el manejo del reloj deben respetarse las minúsculas dadas en las instrucciones. En cuanto a los recordatorios se pueden usar tanto mayúsculas como minúsculas. Un detalle de esta subfunción es que existen 3 tipos de recordatorios que puede sacar por pantalla si el usuario lo desea: cumples, examenes y festivos. Para que el programa lo reconozca fácilmente, el usuario debe escribir esas palabras en tipo_de_recordatorio a la hora de crear uno si es que es de ese tipo (si no, debe escribir su propio tipo).
+Comienza mostrando la hora y fecha actual, junto con el menú principal.
+En el menú, el reloj saluda al usuario y le da las opciones principales que el reloj puede realizar. Dentro de cada una de estas funciones aparecerá otro menú donde se muestran las subfunciones y la vuelta atrás al menú principal.
+Este reloj está adaptado al uso mediante teclado, por lo que la manera para moverse por las funciones y subfunciones o bien volver atrás y cerrar sesión es mediante teclas numéricas. También está la posibilidad de escribir 'FIN' en cualquier parte del programa (a excepción de cuando se está escribiendo dentro de un fichero, como puede ser al escribir un recordatorio), al escribirlo el programa termina y cierra sesión.
 
-Por último sólo decir que esperamos que disfrute de nuestro reloj!
+<p> Ahora va la explicación de como trabaja cada función de nuestro reloj inteligente: </p>
+
+**1. Temporizadores:** al seleccionar esta función se abre un submenú con la distintas opciones a elegir.
+     <p>1. Cronómetro: para iniciar el contador es necesario pulsar la tecla de 'espacio' y el contador empezará a sumar segundos, si se vuelve a pulsar dicha tecla se pausará. Para salir de esta función, hay que pulsar dos veces la tecla 't'.</p>
+     <p>2. Cuenta atrás: lo primero que pide es determinar el tiempo que deseamos poner en nuestra cuenta atrás. Una vez introducidos los segundos, los minutos y las horas, nos pondrá un recuento de los valores introducidos y empezará la cuenta atrás, en cuanto termine volverá al menú de temporizadores.</p>
+     <p>3. Ciclos de tiempo: cuando queremos determinar un ciclo de tiempo se abre otro menú que nos da la opción de seleccionar el método pomodoro, el método de tábata y determinar uno (la forma de determinar el tiempo de hacer 'algo' y el de descanso es muy similar al de determinar el tiempo del cronómetro). Una vez que empieza un ciclo, no se vuelve al menú de temporizadores hasta que no termina el ciclo seleccionado.</p>
+     <p>4. Atrás: vuelve a menú principal</p>
+
+**2. Calendario** @azu
+     <p>1. Ver recordatorios</p>
+     <p>2. Añadir recordatorios</p>
+     <p>3. Editar recordatorio existente</p>
+     <p>4. Eliminar recordatorios existentes y empezar a crear de nuevo</p>
+     <p>5. Atrás</p>
+
+**3. GPS** @sergio
+     <p>1. Radar covid</p>
+     <p>2. Dirección</p>
+     <p>3. Localización</p>
+     <p>4. Atrás</p>
+
+**4. Calculadora:** al seleccionar esta función se abre un submenú con la distintas opciones a elegir.
+     <p>1. Suma: pide dos números y realiza la operación. Y vuelve al menú de la calculadora.</p>
+     <p>2. Resta: pide dos números y realiza la operación. Y vuelve al menú de la calculadora.</p>
+     <p>3. Multiplicar: pide dos números y realiza la operación. Y vuelve al menú de la calculadora.</p>
+     <p>4. División: pide dos números y realiza la operación. Y vuelve al menú de la calculadora.</p>
+     <p>5. Potencia: pide la base y el exponente y realiza la operación. Y vuelve al menú de la calculadora.</p>
+     <p>6. Media aritmética: pide el número total de datos, acto seguido pide sus valores y muestra en pantalla la media. Y vuelve al menú de la calculadora.</p>
+     <p>7. Media ponderada: pide el número total de datos, acto seguido pide sus valores y la ponderación de cada dato, finalmente muestra en pantalla la media. Y vuelve al menú de la calculadora. Y vuelve al menú de la calculadora.</p>
+     <p>8. Ecuación de segundo grado: pide los valores de la ecuación (ax^2 + bx + c = 0) y calcula los valores de la x. Y vuelve al menú de la calculadora.</p>
+     <p>9. Sistema de ecuaciones de dos incógnitas: pide los valores de cada ecuación, muestra el sistema con los valores asignados y en forma de matriz ampliada. Por ultimo, calcula los valores de x e y. Y vuelve al menú de la calculadora.</p>
+     <p>10. Sistema de ecuaciones de tres incógnitas: pide los valores de cada ecuación, muestra el sistema con los valores asignados y en forma de matriz ampliada. Por ultimo, calcula los valores de x e y. Y vuelve al menú de la calculadora.</p>
+    <p>11. Calcular el IVA: lo primero que aparece es una pequeña introducción sobre los tipos de IVA. Después, está la opción de recibir más información sobre los tipos de IVA (presionando cualquier tecla, a excepción del 1 que se utiliza para no recibir más información). Lo próximo es determinar a que tipo pertenece el producto que desea saber su precio desglosado, luego el precio del producto y finalmente aparece en pantalla el desglose. Y vuelve al menú de la calculadora.</p>
+     <p>12. Atrás: vuelve a menú principal.</p>
+
+**5. Suerte:** al seleccionar esta función se abre un submenú con la distintas opciones a elegir.
+     <p>1. Lanzar una moneda: muestra por pantalla el resultado de lanzar una moneda, cara o cruz.</p>
+     <p>2. Lanzar un dado: muestra por pantalla el resultado de lanzar un dado, un número del 1 al 6.</p>
+     <p>3. Elegir una carta: muestra por pantalla el resultado de escoger al azar una carta de la baraja española.</p>
+     <p>4. Elegir uno entre varios: pide al usuario que determine entre cuantos quiere hacer la elección y el programa muestra un número aleatorio que está entre 1 y el número determinado por el usuario.</p>
+     <p>5. Atrás: vuelve a menú principal.</p>
+
+**6. Cerrar sesión:** finaliza el programa.  
+
+<p>Por último sólo decir que esperamos que disfrute de nuestro reloj!</p>
 
 
 ## 5. ¿Por qué lo hemos organizado así?
